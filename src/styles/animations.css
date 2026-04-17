@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,500;9..40,700&family=Outfit:wght@600;800&display=swap');
+
+@keyframes confettiFall {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+
+@keyframes ghostDrift {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.35; }
+  33% { transform: translateY(-5px) scale(1.03); opacity: 0.5; }
+  66% { transform: translateY(3px) scale(0.97); opacity: 0.3; }
+}
+
+@keyframes ghostGlow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(156,163,175,0.05)); }
+  50% { filter: drop-shadow(0 0 14px rgba(156,163,175,0.18)); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes rumble {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-1.5px, 0.5px); }
+  40% { transform: translate(1px, -1px); }
+  60% { transform: translate(-0.5px, 1.5px); }
+  80% { transform: translate(1.5px, -0.5px); }
+}
+
+@keyframes putainPop {
+  0% { opacity: 0; transform: translateX(-50%) scale(0.5) translateY(4px); }
+  15% { opacity: 1; transform: translateX(-50%) scale(1.2) translateY(0); }
+  30% { transform: translateX(-50%) scale(1) translateY(0); }
+  80% { opacity: 1; transform: translateX(-50%) scale(1) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) scale(0.8) translateY(-8px); }
+}
+
+@keyframes racketSwing {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes feteGlow {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  50% { transform: scale(1.15); filter: brightness(1.3); }
+}
+
+@keyframes slideUpToast {
+  from { transform: translate(-50%, 20px); opacity: 0; }
+  to { transform: translate(-50%, 0); opacity: 1; }
+}
+
+@keyframes rocketLaunch {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-80vh); opacity: 0; }
+}
+
+@keyframes spark {
+  0% { transform: rotate(var(--r, 0deg)) translateX(0); opacity: 1; }
+  100% { transform: rotate(var(--r, 0deg)) translateX(40px); opacity: 0; }
+}
+
+@keyframes dropBounce {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.15); }
+  50% { transform: scale(0.95); }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes cellGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(99,102,241,0.2); }
+  50% { box-shadow: 0 0 20px rgba(99,102,241,0.5); }
+}
+
+@keyframes grabbed {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1.15); }
+}
+
+.day-cell {
+  transition: all 0.15s;
+  cursor: pointer;
+}
+
+.day-cell:hover {
+  transform: scale(1.05);
+  z-index: 25;
+}
+
+.day-cell.drag-over {
+  transform: scale(1.12) !important;
+  z-index: 30 !important;
+  border-color: rgba(99,102,241,0.7) !important;
+  box-shadow: 0 0 20px rgba(99,102,241,0.4), inset 0 0 12px rgba(99,102,241,0.1) !important;
+  background: rgba(99,102,241,0.12) !important;
+}
+
+.day-cell.just-dropped {
+  animation: dropBounce 0.4s ease-out;
+}
+
+.mini-av {
+  animation: popIn 0.3s ease-out;
+}

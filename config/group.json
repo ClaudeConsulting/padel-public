@@ -1,0 +1,40 @@
+{
+  "title": "Padel Squad",
+  "booking": {
+    "url": "https://example.com/book",
+    "label": "Book your court"
+  },
+  "whatsapp": {
+    "matchMessage": "Padel booked for {date} — {names}",
+    "feteMessage": "DOUBLE COURT {date} — {names}"
+  },
+  "members": [
+    { "name": "Player 1",  "emoji": "❤️",  "color": "#FF6B35", "trait": "car" },
+    { "name": "Player 2",  "emoji": "🧡",  "color": "#E63946", "trait": "fast" },
+    { "name": "Player 3",  "emoji": "💛",  "color": "#F4A261", "trait": "angry", "soothedBy": "Player 4" },
+    { "name": "Player 4",  "emoji": "💚",  "color": "#2EC4B6", "trait": "fast" },
+    { "name": "Player 5",  "emoji": "💜",  "color": "#7B2D8E" },
+    { "name": "Player 6",  "emoji": "🩵",  "color": "#457B9D" },
+    { "name": "Player 7",  "emoji": "💙",  "color": "#1D3557", "trait": "undecided" },
+    { "name": "Player 8",  "emoji": "🩶",  "color": "#6A994E" },
+    { "name": "Player 9",  "emoji": "🖤",  "color": "#BC4749" },
+    { "name": "Player 10", "emoji": "🤍",  "color": "#E9C46A", "trait": "slow" }
+  ],
+  "ghosts": [
+    { "name": "Ghost 1", "emoji": "👻", "color": "#9CA3AF" },
+    { "name": "Ghost 2", "emoji": "👻", "color": "#9CA3AF" },
+    { "name": "Ghost 3", "emoji": "👻", "color": "#9CA3AF" }
+  ],
+  "quotes": [
+    { "text": "Last one to court buys the beers", "author": "Player 1" },
+    { "text": "I can't make it Tuesday, work drinks", "author": "Player 5" },
+    { "text": "Swear this racket has a mind of its own", "author": "Player 2" },
+    { "text": "Who forgot the balls again?", "author": "Player 9" },
+    { "text": "Rematch next week. Same time.", "author": "Player 4" },
+    { "text": "I'll be 10 minutes late — start without me", "author": "Player 7" },
+    { "text": "That was NOT out", "author": "Player 3" },
+    { "text": "New shoes, new me", "author": "Player 10" },
+    { "text": "Stop lobbing me", "author": "Player 6" },
+    { "text": "Bring a towel, it's going to be hot", "author": "Player 8" }
+  ]
+}
